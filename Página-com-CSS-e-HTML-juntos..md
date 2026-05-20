@@ -1,6 +1,4 @@
 
-
-[style.css](https://github.com/user-attachments/files/27801317/style.css)
-
-[index.html](https://github.com/user-attachments/files/27801460/index.html)
-As últimas alterações não ficaram salvas: as de sublinhado e de cores nos títulos.
+[index1.html](https://github.com/user-attachments/files/28058138/index1.html)
+[style1.css](https://github.com/user-attachments/files/28058141/style1.css)
+Algumas alterações feitas no html, deixando ele mais colorido nao estão aparecendo desde quando subir pra cá.
